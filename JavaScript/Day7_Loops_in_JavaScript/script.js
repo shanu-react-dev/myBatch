@@ -58,4 +58,22 @@
 // }
 
 //! do while
+// let a = 0;
+// do {
+//   console.log("Hello");
+//   a++;
+// } while (a <= 10);
 
+//? for
+for (let i = 0; i <= 10; i++) {
+  //   console.log(i);
+  //   switch (true) {
+  //     case i % 2 == 0:
+  //       console.log("even");
+  //       break;
+  //   }
+
+  if (i % 2 != 0) {
+    console.log("odd");
+  }
+}
